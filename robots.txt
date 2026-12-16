@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://crimsonx-gamespace.vercel.app/sitemap.xml
