@@ -1,0 +1,15 @@
+{
+  "name": "CrimsonX Game Space",
+  "short_name": "CrimsonX",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#06070B",
+  "theme_color": "#FF1744",
+  "icons": [
+    {
+      "src": "assets/crimsonx-icon.png",
+      "sizes": "144x144",
+      "type": "image/png"
+    }
+  ]
+}
