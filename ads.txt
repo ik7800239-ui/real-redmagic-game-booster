@@ -1,0 +1,5 @@
+# CrimsonX Game Space — Clean Family-Safe Ads Declaration (Zero 18+ / Zero Popunder)
+# Monetag Site ID: 3623133 (crimsonx-gamespace.vercel.app)
+# Vignette Banners: 12497793, 12497795 | In-Page Push: 12497796, 12497798
+# Direct Links: 12492518, 12492690 | Push SW: 12497740
+monetag.com, 3623133, DIRECT
