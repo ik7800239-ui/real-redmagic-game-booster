@@ -2,7 +2,7 @@
  * app.js — CrimsonX Game Space Simulator + Option B Direct Link Download Gate
  */
 (function () {
-  const APK_FILE = "downloads/CrimsonX-GameSpace-v2.0.0.apk";
+  const APK_FILE = "downloads/CrimsonX-GameSpace-v2.1.0.apk";
   let step1Timer = null;
   let verifyTimer = null;
   let sponsorBound = false;
@@ -136,7 +136,7 @@
     const goBtn = document.getElementById("dl-go-btn");
     if (fill) fill.style.width = "100%";
     if (step2) { step2.classList.add("done"); step2.textContent = "✓ Sponsor Direct Link verified"; }
-    if (step3) { step3.classList.add("done"); step3.textContent = "✓ CrimsonX-GameSpace-v2.0.0.apk unlocked!"; }
+    if (step3) { step3.classList.add("done"); step3.textContent = "✓ CrimsonX-GameSpace-v2.1.0.apk unlocked!"; }
     if (sub) sub.textContent = "Package ready — tap Start APK Download below.";
     if (goBtn) {
       goBtn.href = APK_FILE;
