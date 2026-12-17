@@ -3,9 +3,11 @@
 **Real RedMagic Game Booster** — Android 7.0–15 (`minSdk 24` / `targetSdk 33`) gaming optimization suite & slanted RedMagic Dual-Wing HUD **by Israil**.
 
 - **Live Download Hub:** https://crimsonx-gamespace.vercel.app/
+- **Pro Sensitivity & Bio Tools:** https://crimsonx-gamespace.vercel.app/tools.html
 - **GitHub Pages Mirror:** https://ik7800239-ui.github.io/real-redmagic-game-booster/
 
-## Key Features (v2.0.0)
+## Key Features (v2.1.0)
+- **Dual Clean Monetization:** Unity LevelPlay SDK (`9.8.0` Banner, Interstitial, Rewarded Boost) + Clean Multi-Slot Monetag (`site_id: 3623133`, `Zero 18+ / Zero Popunder`).
 - **Mecha Armor Cockpit + 5-Tab Nav:** Spinning outer-crosshair Turbine Reactor, 2×2 Dual-Tone Radial Arc Gauges (`CPU`, `RAM`, `TEMP`, `FPS`), Twin Gold-Crimson Wing Switches (`ESPORTS ON`, `DUAL WINGS`), Horizontal Poster Game Cards, and `HOME | BOOST | GAMES | STATS | SETTINGS` bar.
 - **RedMagic Pointed Chevron Dual-Wing Sidebars (`LEFT ⚡ >_` + `RIGHT 🌐 <_`):**: Custom `Canvas` pointed chevron glowing rails, floating corner badges (`GHz` & `FPS`), stacked neon toggle pills (`ESPORTS ON`, `RAM SWEEP`, `FOOTSTEP EQ`, `PING SHIELD`), and graduated sniper crosshair.
 - **Zero Manual Setup:** First-launch Auto Permission Popup leads directly into the **1-Tap Esports Game Deck** (no external Shizuku helper needed).
