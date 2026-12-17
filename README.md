@@ -5,8 +5,9 @@
 - **Live Download Hub:** https://crimsonx-gamespace.vercel.app/
 - **GitHub Pages Mirror:** https://ik7800239-ui.github.io/real-redmagic-game-booster/
 
-## Key Features (v1.3.0)
-- **RedMagic Slanted Dual-Wing Sidebars (`LEFT ⚡` + `RIGHT 🌐`):** Custom `Canvas` trapezoid glowing rails, top wing telemetry header (`GHz · FPS · TEMP · PING`), and slanted edge pull tabs.
+## Key Features (v2.0.0)
+- **Mecha Armor Cockpit + 5-Tab Nav:** Spinning outer-crosshair Turbine Reactor, 2×2 Dual-Tone Radial Arc Gauges (`CPU`, `RAM`, `TEMP`, `FPS`), Twin Gold-Crimson Wing Switches (`ESPORTS ON`, `DUAL WINGS`), Horizontal Poster Game Cards, and `HOME | BOOST | GAMES | STATS | SETTINGS` bar.
+- **RedMagic Pointed Chevron Dual-Wing Sidebars (`LEFT ⚡ >_` + `RIGHT 🌐 <_`):**: Custom `Canvas` pointed chevron glowing rails, floating corner badges (`GHz` & `FPS`), stacked neon toggle pills (`ESPORTS ON`, `RAM SWEEP`, `FOOTSTEP EQ`, `PING SHIELD`), and graduated sniper crosshair.
 - **Zero Manual Setup:** First-launch Auto Permission Popup leads directly into the **1-Tap Esports Game Deck** (no external Shizuku helper needed).
 - **Esports Mode + Glowing HUD Banner:** Toggling `ESPORTS MODE` flashes **`⚡ ESPORTS MODE ACTIVATED — BEST PERFORMANCE ENABLED`** without blocking game touches.
 - **Real Non-Root Optimizations:**
