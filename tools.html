@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="google-site-verification" content="PorehqCRg5NrBsVYUgPfuvt_CvtC6CRhT_uTnqxITfI" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pro Gamer Tools — BGMI/Free Fire Sensitivity, Invisible Name & FPS Pack | CrimsonX</title>
+  <meta name="description" content="Free BGMI & Free Fire Max Sensitivity Generator, Invisible Blank Space Name Maker, Stylish Clan Bio Fonts, and AES Secret Chat Lock by CrimsonX Game Space (Israil Edition)." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://crimsonx-gamespace.vercel.app/tools.html" />
+  <link rel="icon" type="image/png" href="assets/crimsonx-icon.png" />
+  <link rel="stylesheet" href="styles.css?v=2" />
+  <style>
+    .tool-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+      margin: 22px 0;
+    }
+    .tool-card {
+      background: linear-gradient(155deg, rgba(24, 10, 14, 0.94), rgba(10, 10, 16, 0.96));
+      border: 1px solid rgba(255, 23, 68, 0.34);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    }
+    .tool-card h2 {
+      margin: 0 0 8px;
+      font-size: 1.12rem;
+      color: #ff4f6d;
+    }
+    .tool-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 10px 0;
+    }
+    .tool-input, .tool-select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(8, 8, 12, 0.9);
+      color: #f4f6fb;
+      font-size: 0.92rem;
+      margin-bottom: 10px;
+    }
+    .tool-output {
+      background: rgba(6, 8, 12, 0.92);
+      border: 1px dashed rgba(0, 229, 255, 0.42);
+      border-radius: 12px;
+      padding: 12px;
+      font-family: monospace;
+      font-size: 0.86rem;
+      color: #d9f7ff;
+      white-space: pre-wrap;
+      word-break: break-word;
+      margin: 10px 0;
+    }
+    .tool-status {
+      font-size: 0.8rem;
+      color: #00e676;
+      min-height: 18px;
+      margin-top: 6px;
+    }
+    .share-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      border-radius: 16px;
+      border: 1px solid rgba(0, 230, 118, 0.35);
+      background: rgba(0, 230, 118, 0.06);
+      margin: 22px 0;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/crimsonx-icon.png" alt="CrimsonX" />
+      <span>CRIMSON-X PRO TOOLS</span>
+      <span class="dot-live"></span>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Home &amp; APK</a>
+      <a href="tools.html">Gamer Tools</a>
+      <a href="about.html">About</a>
+      <span id="ad-hud-pill" class="hud-pill">MONETAG: VERIFYING</span>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero" style="grid-template-columns: 1fr;">
+      <div>
+        <div class="badge-row">
+          <span class="chip">FREE PRO SENSITIVITY</span>
+          <span class="chip cyan">INVISIBLE NAME MAKER</span>
+          <span class="chip green">ZERO POPUNDER · FAMILY SAFE</span>
+        </div>
+        <h1>BGMI / Free Fire <span style="color:var(--crimson)">Pro Config &amp; Bio Studio</span></h1>
+        <p>
+          Lag-free sensitivity presets (Vivo Y36, Snapdragon, Helio), Free Fire / BGMI Invisible Space Name generator,
+          stylish clan tags, aur AES Secret WhatsApp Chat Lock — 100% free tools powered by <strong>CrimsonX Game Space</strong>.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="index.html#download">⬇ Get CrimsonX v2.1.0 APK</a>
+          <button id="share-wa-top" class="btn" type="button">📲 Share Tools on WhatsApp</button>
+        </div>
+      </div>
+    </section>
+
+    <div id="ad-slot-tools-top" class="ad-slot" style="margin:14px 0;padding:12px 16px;border-radius:12px;border:1px solid rgba(255,23,68,0.28);background:rgba(18,10,14,0.85);"></div>
+
+    <section class="tool-grid">
+      <article class="tool-card">
+        <h2>1. Pro Sensitivity &amp; Zero-Lag Pack</h2>
+        <select id="s-game" class="tool-select">
+          <option value="BGMI / PUBG">BGMI / PUBG Mobile</option>
+          <option value="Free Fire Max">Free Fire Max (Headshot)</option>
+          <option value="COD Mobile">Call of Duty Mobile</option>
+        </select>
+        <select id="s-device" class="tool-select">
+          <option value="Vivo Y36 / Snapdragon 680">Vivo Y36 / Snapdragon 680 (8GB)</option>
+          <option value="4GB Budget">4GB RAM Android (Lag-Fix)</option>
+          <option value="6GB Mid">6GB RAM Mid-Range</option>
+          <option value="8GB+ Flagship">8GB–12GB+ Gaming Phone</option>
+        </select>
+        <button id="btn-gen-sensi" class="btn btn-primary" type="button" style="width:100%;">⚡ Generate &amp; Copy Pro Pack</button>
+        <pre id="out-sensi" class="tool-output">Select your game &amp; device above...</pre>
+        <div id="st-sensi" class="tool-status"></div>
+      </article>
+
+      <article class="tool-card">
+        <h2>2. Invisible Name &amp; Blank Message</h2>
+        <p style="font-size:0.86rem;color:#b8c1d1;margin:0 0 10px;">
+          Free Fire / BGMI me blank ID aur WhatsApp/Instagram par invisible message bhejne ke liye 1-tap copy:
+        </p>
+        <div class="tool-row">
+          <button id="btn-inv-small" class="btn" type="button">Copy Invisible Space (1x)</button>
+          <button id="btn-inv-big" class="btn btn-primary" type="button">Copy Blank Block (WhatsApp)</button>
+        </div>
+        <pre id="out-inv" class="tool-output">[ㅤ] ← Hangul Filler U+3164 (Game Safe)</pre>
+        <div id="st-inv" class="tool-status"></div>
+      </article>
+
+      <article class="tool-card">
+        <h2>3. Stylish Esports Name Generator</h2>
+        <input id="clan-input" class="tool-input" type="text" maxlength="24" placeholder="Enter gamer name (e.g. ISRAIL)" value="ISRAIL" />
+        <button id="btn-gen-fonts" class="btn btn-primary" type="button" style="width:100%;">✨ Make 6 Esports Styles</button>
+        <pre id="out-fonts" class="tool-output">꧁༒•ISRAIL•༒꧂
+⚡ISRAIL么YT
+𝕴𝕾𝕽𝕬𝕴𝕷</pre>
+        <div id="st-fonts" class="tool-status"></div>
+      </article>
+
+      <article class="tool-card">
+        <h2>4. AES Secret WhatsApp Message Lock</h2>
+        <input id="aes-msg" class="tool-input" type="text" placeholder="Secret message likho..." />
+        <input id="aes-pass" class="tool-input" type="text" placeholder="Password (e.g. 786)" />
+        <div class="tool-row">
+          <button id="btn-aes-enc" class="btn btn-primary" type="button" style="flex:1;">🔒 Lock &amp; Copy</button>
+          <button id="btn-aes-dec" class="btn" type="button" style="flex:1;">🔓 Unlock</button>
+        </div>
+        <pre id="out-aes" class="tool-output">Type message + password to lock/unlock...</pre>
+        <div id="st-aes" class="tool-status"></div>
+      </article>
+    </section>
+
+    <section class="share-strip">
+      <div>
+        <strong style="color:#00e676;">🔥 Squad Share Challenge</strong>
+        <p style="margin:4px 0 0;font-size:0.86rem;color:#c9d2e3;">Apne gaming group me share karo — sabka ping &amp; FPS boost hoga!</p>
+      </div>
+      <div class="tool-row" style="margin:0;">
+        <button id="btn-share-wa" class="btn btn-primary" type="button">WhatsApp Share</button>
+        <button id="btn-share-tg" class="btn" type="button">Telegram Share</button>
+        <button id="btn-share-copy" class="btn" type="button">Copy Invite Link</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>CrimsonX Game Space · Crafted by <strong>Israil</strong> · <a href="index.html">Download APK</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+  </footer>
+
+  <script src="ads-config.js?v=7"></script>
+  <script src="ad-bridge.js?v=7"></script>
+  <script>
+    (function () {
+      const SITE_URL = "https://crimsonx-gamespace.vercel.app/";
+      function fireSponsor(label) {
+        try {
+          if (window.CrimsonAdBridge) {
+            if (typeof window.CrimsonAdBridge.triggerStepAd === "function") {
+              window.CrimsonAdBridge.triggerStepAd(true);
+            }
+            if (typeof window.CrimsonAdBridge.getDirectLinkUrl === "function") {
+              const dlUrl = window.CrimsonAdBridge.getDirectLinkUrl();
+              if (dlUrl) window.open(dlUrl, "_blank", "noopener,noreferrer");
+            }
+          }
+        } catch (e) {}
+      }
+
+      async function copyTxt(text, stEl, okMsg) {
+        try {
+          await navigator.clipboard.writeText(text);
+          stEl.textContent = okMsg;
+        } catch (e) {
+          stEl.textContent = "Copied preview ready — select text above!";
+        }
+      }
+
+      const SENSI_DB = {
+        "BGMI / PUBG": {
+          "Vivo Y36 / Snapdragon 680": "Camera: 118% | Red Dot: 58% | 2x: 36% | 3x: 24%\nADS Red Dot: 54% | Gyro 300% (No-Scope) / 260% (Red Dot)\nCrimsonX Profile: ESPORTS ON + Footstep EQ + Smooth+60FPS",
+          "4GB Budget": "Camera: 125% | Red Dot: 62% | 2x: 40% | 3x: 26%\nADS Red Dot: 60% | Turn OFF Shadows & Auto-Adjust Graphics\nCrimsonX Profile: DEEP RAM SWEEP + Ping Shield ON",
+          "6GB Mid": "Camera: 115% | Red Dot: 55% | 2x: 34% | 3x: 22%\nADS Red Dot: 52% | Gyro Always On (285%)\nCrimsonX Profile: RISE + Crosshair Cyan",
+          "8GB+ Flagship": "Camera: 110% | Red Dot: 52% | 2x: 32% | 3x: 21%\nADS Red Dot: 48% | Gyro 320% Fast Flicks\nCrimsonX Profile: DIABLO + Ultra Game Mode"
+        },
+        "Free Fire Max": {
+          "Vivo Y36 / Snapdragon 680": "General: 192 | Red Dot: 184 | 2x Scope: 168 | 4x Scope: 152\nAWM Scope: 98 | Free Look: 145 | Fire Button: 46%\nCrimsonX Profile: ESPORTS ON + Touch Boost + 60 FPS",
+          "4GB Budget": "General: 198 | Red Dot: 190 | 2x Scope: 174 | 4x Scope: 158\nGraphics: Standard + High FPS Normal | Fire Button: 44%\nCrimsonX Profile: RAM SWEEP before every CS Ranked match",
+          "6GB Mid": "General: 188 | Red Dot: 178 | 2x Scope: 164 | 4x Scope: 148\nGraphics: Ultra + High FPS | Fire Button: 48%\nCrimsonX Profile: ESPORTS + Ping Shield DNS",
+          "8GB+ Flagship": "General: 180 | Red Dot: 172 | 2x Scope: 160 | 4x Scope: 145\nGraphics: Max + High FPS | Fire Button: 45%\nCrimsonX Profile: DIABLO + Tactical Sniper Crosshair"
+        },
+        "COD Mobile": {
+          "Vivo Y36 / Snapdragon 680": "Standard: 88 | ADS: 96 | Tactical: 82 | Sniper: 58\nFixed Speed Mode | Frame Rate: Max | Graphic: Low/Medium\nCrimsonX Profile: Footstep EQ + ESPORTS ARENA",
+          "4GB Budget": "Standard: 94 | ADS: 102 | Tactical: 86 | Sniper: 62\nShader Preload ON + RAM Sweep Enabled",
+          "6GB Mid": "Standard: 86 | ADS: 92 | Tactical: 80 | Sniper: 55\nSpeed Acceleration 110 + Ping Shield ON",
+          "8GB+ Flagship": "Standard: 84 | ADS: 90 | Tactical: 78 | Sniper: 52\n120Hz Unlock + CrimsonX Telemetry Bar"
+        }
+      };
+
+      document.getElementById("btn-gen-sensi").addEventListener("click", () => {
+        const g = document.getElementById("s-game").value;
+        const d = document.getElementById("s-device").value;
+        const txt = `[${g} · ${d}]\n` + SENSI_DB[g][d] + `\nDownload App: ${SITE_URL}`;
+        document.getElementById("out-sensi").textContent = txt;
+        copyTxt(txt, document.getElementById("st-sensi"), "✓ Pro Pack copied! Sponsor link opened.");
+        fireSponsor("pro_sensi_pack");
+      });
+
+      document.getElementById("btn-inv-small").addEventListener("click", () => {
+        const inv = "\u3164";
+        document.getElementById("out-inv").textContent = "Invisible Space copied: [" + inv + "]";
+        copyTxt(inv, document.getElementById("st-inv"), "✓ 1x Game-Safe Invisible Name character copied!");
+        fireSponsor("inv_small");
+      });
+
+      document.getElementById("btn-inv-big").addEventListener("click", () => {
+        const blk = ("\u3164".repeat(4) + "\n").repeat(6);
+        document.getElementById("out-inv").textContent = "Blank WhatsApp Block ready (6 invisible lines)!";
+        copyTxt(blk, document.getElementById("st-inv"), "✓ Blank WhatsApp Block copied!");
+        fireSponsor("inv_block");
+      });
+
+      const FANCY_MAP = {
+        a:"𝖆",b:"𝖇",c:"𝖈",d:"𝖉",e:"𝖊",f:"𝖋",g:"𝖌",h:"𝖍",i:"𝖎",j:"𝖏",k:"𝖐",l:"𝖑",m:"𝖒",
+        n:"𝖓",o:"𝖔",p:"𝖕",q:"𝖖",r:"𝖗",s:"𝖘",t:"𝖙",u:"𝖚",v:"𝖛",w:"𝖜",x:"𝖝",y:"𝖞",z:"𝖟"
+      };
+      function fancy(s) {
+        return s.toLowerCase().split("").map(c => FANCY_MAP[c] || c).join("");
+      }
+      document.getElementById("btn-gen-fonts").addEventListener("click", () => {
+        const raw = (document.getElementById("clan-input").value || "CRIMSON").trim();
+        const out = [
+          `꧁༒•${raw.toUpperCase()}•༒꧂`,
+          `⚡${raw.toUpperCase()}么PRO`,
+          `${fancy(raw)} ×͜×`,
+          `亗『${raw}』亗`,
+          `★彡[${raw.toUpperCase()}]彡★`,
+          `•${raw.split("").join("·")}•`
+        ].join("\n");
+        document.getElementById("out-fonts").textContent = out;
+        copyTxt(out, document.getElementById("st-fonts"), "✓ 6 Esports Styles copied!");
+        fireSponsor("esports_fonts");
+      });
+
+      async function deriveKey(pass, salt) {
+        const enc = new TextEncoder();
+        const km = await crypto.subtle.importKey("raw", enc.encode(pass), "PBKDF2", false, ["deriveKey"]);
+        return crypto.subtle.deriveKey(
+          { name: "PBKDF2", salt, iterations: 40000, hash: "SHA-256" },
+          km,
+          { name: "AES-GCM", length: 256 },
+          false,
+          ["encrypt", "decrypt"]
+        );
+      }
+
+      document.getElementById("btn-aes-enc").addEventListener("click", async () => {
+        const msg = document.getElementById("aes-msg").value.trim();
+        const pass = document.getElementById("aes-pass").value.trim();
+        const st = document.getElementById("st-aes");
+        if (!msg || !pass) { st.textContent = "Message aur Password dono likho."; return; }
+        const salt = crypto.getRandomValues(new Uint8Array(12));
+        const iv = crypto.getRandomValues(new Uint8Array(12));
+        const key = await deriveKey(pass, salt);
+        const cipher = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv }, key, new TextEncoder().encode(msg)));
+        const pack = new Uint8Array(salt.length + iv.length + cipher.length);
+        pack.set(salt, 0); pack.set(iv, 12); pack.set(cipher, 24);
+        const b64 = "CX-LOCK:" + btoa(String.fromCharCode(...pack));
+        document.getElementById("out-aes").textContent = b64;
+        copyTxt(b64, st, "✓ AES-GCM Locked code copied! WhatsApp par bhej do.");
+        fireSponsor("aes_lock");
+      });
+
+      document.getElementById("btn-aes-dec").addEventListener("click", async () => {
+        const raw = document.getElementById("aes-msg").value.trim().replace(/^CX-LOCK:/, "");
+        const pass = document.getElementById("aes-pass").value.trim();
+        const st = document.getElementById("st-aes");
+        try {
+          const bytes = Uint8Array.from(atob(raw), c => c.charCodeAt(0));
+          const key = await deriveKey(pass, bytes.slice(0, 12));
+          const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: bytes.slice(12, 24) }, key, bytes.slice(24));
+          document.getElementById("out-aes").textContent = new TextDecoder().decode(plain);
+          st.textContent = "✓ Unlocked!";
+        } catch (e) {
+          st.textContent = "Wrong password or invalid CX-LOCK text.";
+        }
+      });
+
+      const SHARE_TEXT = `RedMagic Dual-Wing Game Booster + Free Fire / BGMI Sensitivity Tool try kar! Zero lag + Ping Shield: ${SITE_URL}`;
+      function openShare(url) {
+        fireSponsor("viral_share");
+        window.open(url, "_blank", "noopener,noreferrer");
+      }
+      document.getElementById("share-wa-top").addEventListener("click", () => openShare(`https://wa.me/?text=${encodeURIComponent(SHARE_TEXT)}`));
+      document.getElementById("btn-share-wa").addEventListener("click", () => openShare(`https://wa.me/?text=${encodeURIComponent(SHARE_TEXT)}`));
+      document.getElementById("btn-share-tg").addEventListener("click", () => openShare(`https://t.me/share/url?url=${encodeURIComponent(SITE_URL)}&text=${encodeURIComponent("CrimsonX Dual-Wing Game Booster APK + Free Sensitivity Tools")}`));
+      document.getElementById("btn-share-copy").addEventListener("click", () => copyTxt(SHARE_TEXT, document.getElementById("st-aes"), "✓ Squad invite copied!"));
+
+      if (window.CrimsonAdBridge && typeof window.CrimsonAdBridge.init === "function") {
+        window.CrimsonAdBridge.init();
+      }
+    })();
+  </script>
+</body>
+</html>
